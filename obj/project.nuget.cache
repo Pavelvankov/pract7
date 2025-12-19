@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iQcmPWhlvkElVv0eVFdUksKrmFTJMvrUC1y4I1+MWb7aU9GrbuGMPaZPGlIsVpV2TEQElDHRR7uN0IfOLRqVjA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\st310-03\\Documents\\Vankov\\pract7\\pract7.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\st310-03\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

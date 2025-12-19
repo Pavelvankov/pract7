@@ -1,0 +1,92 @@
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\pract7.exe
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\pract7.deps.json
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\pract7.runtimeconfig.json
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\pract7.dll
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\pract7.pdb
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.csproj.AssemblyReference.cache
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.cache
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.lref
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.g.resources
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfoInputs.cache
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfo.cs
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.csproj.CoreCompileInputs.cache
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.csproj.Up2Date
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.dll
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\refint\pract7.dll
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.pdb
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\pract7.genruntimeconfig.cache
+C:\Users\Your PC\Documents\Для отчётов\ТРПО\pract7\obj\Debug\net8.0-windows\ref\pract7.dll
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\pract7.exe
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\pract7.deps.json
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\pract7.runtimeconfig.json
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\pract7.dll
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\pract7.pdb
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.csproj.AssemblyReference.cache
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.cache
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.lref
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.g.resources
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfoInputs.cache
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfo.cs
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.csproj.Up2Date
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.dll
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\refint\pract7.dll
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.pdb
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\pract7.genruntimeconfig.cache
+C:\Users\st310-02\Desktop\TRPO_Kirichenko\pract7\obj\Debug\net8.0-windows\ref\pract7.dll
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\pract7.exe
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\pract7.deps.json
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\pract7.runtimeconfig.json
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\pract7.dll
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\pract7.pdb
+C:\Users\st310-03\Documents\Vankov\pract7\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.csproj.AssemblyReference.cache
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.cache
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.lref
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.g.resources
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfoInputs.cache
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfo.cs
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.csproj.CoreCompileInputs.cache
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.csproj.CopyComplete
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.dll
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\refint\pract7.dll
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.pdb
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\pract7.genruntimeconfig.cache
+C:\Users\st310-03\Documents\Vankov\pract7\obj\Debug\net8.0-windows\ref\pract7.dll
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\pract7.exe
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\pract7.deps.json
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\pract7.runtimeconfig.json
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\pract7.dll
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\pract7.pdb
+C:\Users\user\Desktop\Новая папка (6)\pract7\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.cache
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7_MarkupCompile.lref
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.g.resources
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.AssemblyInfo.cs
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.csproj.Up2Date
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.dll
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\refint\pract7.dll
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.pdb
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\pract7.genruntimeconfig.cache
+C:\Users\user\Desktop\Новая папка (6)\pract7\obj\Debug\net8.0-windows\ref\pract7.dll
